@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&color=b1ba04&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Dineth+Nupehewa;Software+Engineering+Graduate+  Full-Stack+Developer;Web+%26+Mobile+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&color=16B8A6&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Dineth+Nupehewa;Software+Engineering+Graduate;Full-Stack+Developer;Web+%26+Mobile+App+Developer" />
 </p>
 
 ---
