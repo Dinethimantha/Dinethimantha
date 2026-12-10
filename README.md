@@ -1,90 +1,141 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&color=16B8A6&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Dineth+Nupehewa;Software+Engineering+Graduate;Full-Stack+Developer;Web+%26+Mobile+App+Developer" />
-</p>
+&#x20;\<div align="center">
 
----
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Dineth%20Imantha&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Graduate%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Dineth%20Imantha\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineering%20Graduate%20%7C%20Full-Stack%20Developer\&descAlignY=58\&descSize=16)" width="100%" />
 
- 🚀 About Me
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=16D9E3&center=true&vCenter=true&width=650&lines=Software+Engineering+Graduate;Full-Stack+Web+Developer;Mobile+Application+Developer;Turning+Ideas+Into+Real+Applications](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=21\&duration=3000\&pause=1000\&color=16D9E3\&center=true\&vCenter=true\&width=650\&lines=Software+Engineering+Graduate;Full-Stack+Web+Developer;Mobile+Application+Developer;Turning+Ideas+Into+Real+Applications)" alt="Typing SVG" />
 
-Software Engineering Graduate with a strong passion for Full-Stack Development, Mobile Application Development, and building innovative software solutions. Experienced in Flutter, Dart, JavaScript, Node.js, Express.js, MongoDB, Firebase, and Python. Passionate about problem-solving, learning new technologies, and creating user-friendly applications that solve real-world problems.
 
-I enjoy building scalable full-stack applications, designing clean user interfaces, and developing efficient backend systems.
+\
 
-- 🔭 Currently working on **MERN stack** and **Flutter** projects  
-- 💡 Passionate about **modern web technologies & mobile apps**  
-- 🎓 Pursuing a **Software Engineering degree at NSBM**  
-- 🤝 Open to **Internships, Collaborations, and Open-Source Contributions**  
-- 📈 Continuously improving problem-solving and development skills
 
----
+\</div>
 
-## 🌐 Connect With Me
+ 👨‍💻 About Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dineth-nupehewa-258987355/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white"/>
-  </a>
-  <a href="mailto:dinethimanthaa6@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+I'm **Dineth Imantha Nupehewa**, a Software Engineering graduate from the **University of Plymouth**, delivered through **NSBM Green University, Sri Lanka**, with **Second Class Honours (Upper Division)**.
 
----
+I'm passionate about building practical software solutions, developing full-stack web and mobile applications, and continuously exploring new technologies.
 
- 💻 Tech Stack
+- 🎓 BSc (Hons) Software Engineering Graduate
+- 💻 Interested in Full-Stack Development and Mobile Application Development
+- 🚀 Experienced in developing web applications, REST APIs and database-driven systems
+- 🧠 Interested in problem-solving, clean code and continuous learning
+- 🌍 Based in Matara, Sri Lanka
+- 📫 Reach me at [**dinethimantha6@gmail.com**](mailto\:dinethimantha6@gmail.com)
 
- 🧑‍💻 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+ 🛠️ Technologies & Tools
 
- 🌐 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=flat&logo=bootstrap&logoColor=white)
+ Programming Languages
 
- 🔙 Backend & Databases
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/MSSQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,ts,js,python,cs,c](https://skillicons.dev/icons?i=java,ts,js,python,cs,c)" />
+\</p>
 
- 📱 Mobile & Cloud
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+ Web Development
 
- ⚙️ Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-2C5263?style=flat&logo=jenkins&logoColor=white)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=spring,angular,react,nodejs,express,bootstrap,flask,html,css,tailwind](https://skillicons.dev/icons?i=spring,angular,react,nodejs,express,bootstrap,flask,html,css,tailwind)" />
+\</p>
 
----
+ Databases
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase)" />
+\</p>
+
+ Mobile Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase](https://skillicons.dev/icons?i=flutter,dart,firebase)" />
+\</p>
+
+ Tools & Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,figma,vscode,androidstudio,vercel](https://skillicons.dev/icons?i=git,github,docker,figma,vscode,androidstudio,vercel)" />
+\</p>
+
+🚀 Featured Projects
+
+💊 MediTrack – Pharmacy Management System
+
+A full-stack pharmacy management system designed to manage pharmacy operations, including inventory, point of sale, purchasing, sales and multi-branch management.
+
+Technologies: HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js, MongoDB
+
+🔗 [View Repository](https://github.com/Dinethimantha/MediTrack)
+
+ 🇱🇰 LankaGO – Smart Tourist Assistance & Destination Recommendation System
+
+An AI-powered tourism application designed to help users discover destinations, accommodation and restaurants across Sri Lanka. Includes smart recommendations, an AI chatbot, ride-hailing integration, offline access and eco-friendly travel features.
+
+Technologies: Flutter, Dart, Firebase, Python, Flask, Machine Learning
+
+🔗 [View Repository](https://github.com/Dinethimantha/Lankago_app)
+
+ 📚 Other Academic Projects
+
+| Project                               | Description                                                                                | Technologies                           |
+| ------------------------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------- |
+| 🎬 Online Movie Ticket Booking System | Developed Movies and Login sections with navigation and movie image galleries.             | Java, NetBeans                         |
+| 🩺 Doctor Booking System              | Developed the My Orders page and integrated backend APIs to display order history.         | React, JavaScript, Tailwind CSS, Flask |
+| 🎟️ Movie Ticket Booking System       | Full-stack booking application with user login, seat selection and user management.        | React, MongoDB, JavaScript, Docker     |
+| 🛒 Supermarket POS System             | Developed order management, item selection, order processing and bill generation features. | HTML, CSS, JavaScript                  |
+| 🎵 Mobile Music App                   | Developed the home page and search functionality for browsing songs.                       | Flutter, Dart, Firebase                |
+| ♿ IoT Smart Wheelchair                | Contributed to an IoT-based smart wheelchair with sensor integration.                      | IoT                                    |
+| 🌫️ Real-Time Air Quality Monitoring  | Developed a dashboard to monitor and visualize real-time air quality data.                 | Sensor Data, Dashboard                 |
+| 🚗 Car Wash Management System         | Developed employee and customer management features.                                       | C#                                     |
+
+🎓 Education
+
+BSc (Hons) Software Engineering
+University of Plymouth | NSBM Green University
+2023 – 2026
+🏆 Second Class Honours (Upper Division)
+
+GCE Advanced Level – Physical Science Stream
+Rahula College, Matara | 2022
+
+ 📜 Certificates
+
+- Diploma in English – British Way English Academy (2025)
+- Advanced Certificate Program – NSBM Green University (2023)
+- Frontend Web Development – University of Moratuwa, CODL
+- Python Programming – University of Moratuwa, CODL
+- Web Design – University of Moratuwa, CODL
 
  📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Dinethimantha&theme=merko" />
-</p>
+\<div align="center">
 
-<br/> 
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Dinethimantha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Dinethimantha\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Dinethimantha&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Dinethimantha\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinethimantha&theme=tomorrow&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-</p>
+\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Dinethimantha&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Dinethimantha\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+ 📈 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Dinethimantha&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Dinethimantha\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+
+\</div>
+
+ 🤝 Let's Connect
+
+I'm always interested in learning, collaborating and exploring new opportunities in software engineering.
+
+\<div align="center">
 
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dinethimantha&style=flat&color=blue" />
-</p>
+\
 
-⭐ <i>Thanks for visiting my profile — feel free to explore my repositories!</i>
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=110\&section=footer)" width="100%" />
+
+"Building today, improving every day."
+
+\</div>
