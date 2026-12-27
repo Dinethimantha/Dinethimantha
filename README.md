@@ -21,7 +21,7 @@
 
 ---
 
- 👨‍💻 About Me
+## 👨‍💻 About Me
 
 Hello! I'm **Dineth Imantha Nupehewa**, a Software Engineering graduate from the **University of Plymouth**, delivered through **NSBM Green University, Sri Lanka**, with **Second Class Honours (Upper Division)**.
 
@@ -37,39 +37,39 @@ I enjoy developing modern web applications, mobile applications and software sol
 
 ---
 
- 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
- Programming Languages
+### Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,ts,js,python,cs,c" />
 </p>
 
- Frontend Development
+### Frontend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,react,angular,bootstrap,tailwind" />
 </p>
 
- Backend Development
+### Backend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express,flask,fastapi" />
 </p>
 
- Databases & Cloud
+### Databases & Cloud
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase" />
 </p>
 
- Mobile Development
+### Mobile Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=flutter,dart" />
 </p>
 
- Tools & Platforms
+### Tools & Platforms
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,vscode,androidstudio" />
@@ -77,13 +77,13 @@ I enjoy developing modern web applications, mobile applications and software sol
 
 ---
 
- 🚀 Featured Projects
+## 🚀 Featured Projects
 
- 💊 MediTrack – Pharmacy Management System
+### 💊 MediTrack – Pharmacy Management System
 
 A full-stack pharmacy management system designed to streamline pharmacy operations through inventory management, point of sale, purchasing, sales, stock management and multi-branch functionality.
 
-Technologies:
+**Technologies:**
 `HTML` `CSS` `JavaScript` `Bootstrap` `Node.js` `Express.js` `MongoDB`
 
 <a href="https://github.com/Dinethimantha/MediTrack">
@@ -94,7 +94,8 @@ Technologies:
 
 A smart tourism application designed to help users discover destinations and travel-related services across Sri Lanka. Includes destination recommendations, AI-based features and tourism assistance.
 
-Technologies:`Flutter` `Dart` `Firebase` `Python` `Flask` `Machine Learning`
+**Technologies:**
+`Flutter` `Dart` `Firebase` `Python` `Flask` `Machine Learning`
 
 <a href="https://github.com/Dinethimantha/Lankago_app">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-16B8A6?style=for-the-badge&logo=github&logoColor=white"/>
@@ -102,7 +103,7 @@ Technologies:`Flutter` `Dart` `Firebase` `Python` `Flask` `Machine Learning`
 
 ---
 
- 📚 Other Academic Projects
+## 📚 Other Academic Projects
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -117,17 +118,17 @@ Technologies:`Flutter` `Dart` `Firebase` `Python` `Flask` `Machine Learning`
 
 ---
 
- 🎓 Education
+## 🎓 Education
 
- BSc (Hons) Software Engineering
+### BSc (Hons) Software Engineering
 
-University of Plymouth | NSBM Green University
+**University of Plymouth | NSBM Green University**
 
 2023 – 2026
 
 🏆 Second Class Honours (Upper Division)
 
- GCE Advanced Level – Physical Science Stream
+### GCE Advanced Level – Physical Science Stream
 
 **Rahula College, Matara**
 
@@ -135,7 +136,7 @@ University of Plymouth | NSBM Green University
 
 ---
 
- 📜 Certifications
+## 📜 Certifications
 
 - Diploma in English – British Way English Academy (2025)
 - Advanced Certificate Program – NSBM Green University (2023)
@@ -145,7 +146,7 @@ University of Plymouth | NSBM Green University
 
 ---
 
- 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -153,15 +154,21 @@ University of Plymouth | NSBM Green University
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinethimantha&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=tokyonight&hide_border=true" />
 
-<br/>
+</div>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=Dinethimantha&theme=tokyonight&hide_border=true" />
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img width="95%" src="https://streak-stats.demolab.com/?user=Dinethimantha&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
- 📈 Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -171,7 +178,7 @@ University of Plymouth | NSBM Green University
 
 ---
 
- 🤝 Connect With Me
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -191,6 +198,6 @@ University of Plymouth | NSBM Green University
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:16B8A6&height=120&section=footer" width="100%"/>
 
-Building today, improving every day.
+**Building today, improving every day.**
 
 </div>
