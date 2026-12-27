@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:16B8A6&height=230&section=header&text=DINETH%20IMANTHA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Graduate%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17" width="100%" />
@@ -149,13 +150,19 @@ A smart tourism application designed to help users discover destinations and tra
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dinethimantha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Dinethimantha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinethimantha&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dinethimantha&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=tokyonight&hide_border=true" />
 
-<br/>
+</div>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dinethimantha&theme=tokyonight&hide_border=true" />
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img width="95%" src="https://streak-stats.demolab.com/?user=Dinethimantha&theme=tokyonight&hide_border=true" />
 
 </div>
 
