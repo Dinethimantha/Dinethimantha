@@ -150,9 +150,9 @@ A smart tourism application designed to help users discover destinations and tra
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dinethimantha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Dinethimantha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinethimantha&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dinethimantha&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=tokyonight&hide_border=true" />
 
 </div>
 
